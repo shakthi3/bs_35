@@ -1,0 +1,3 @@
+MODaL - 1. click a button 2. open a popup dialog box(model) 3. header(title) 4.
+body(content) 5. footer(save and close buttons) div- model div- model-dialog
+div- model-content
